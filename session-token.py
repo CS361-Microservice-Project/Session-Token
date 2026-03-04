@@ -13,7 +13,7 @@ tokens = {}
 
 # TOKEN_LIFETIME is how many seconds a token stays valid after creation.
 # 900 seconds equals 15 minutes.
-TOKEN_LIFETIME = 10
+TOKEN_LIFETIME = 900
 
 
 # create_token: Generates a new UUID-based session token, stores it with an expiration time, and returns it.
